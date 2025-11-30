@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio:Romanov Kirill.com</title>
+<style>
+    body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background: #eef3ff;
+        color: #1e1e1e;
+    }
+    header {
+        background: linear-gradient(135deg, #003cff, #4f8aff);
+        padding: 20px 40px;
+        color: white;
+        font-size: 26px;
+        font-weight: 700;
+        text-align: center;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    section {
+        max-width: 1000px;
+        margin: 40px auto;
+        padding: 30px;
+        background: white;
+        border-radius: 16px;
+        box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    }
+    h1 {
+        margin-top: 0;
+        color: #003cff;
+        font-size: 32px;
+    }
+    p {
+        font-size: 20px;
+        line-height: 1.6;
+    }
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 20px;
+        background: #003cff;
+        color: white;
+        text-decoration: none;
+        border-radius: 10px;
+        font-size: 18px;
+        transition: 0.2s;
+    }
+    .btn:hover {
+        background: #0029a8;
+    }
+    .contacts {
+        display: none;
+        margin-top: 20px;
+        padding: 20px;
+        background: #f4f6ff;
+        border-radius: 12px;
+        font-size: 18px;
+    }
+</style>
+</head>
+<body>
+<header>
+    Портфолио — Карьерные достижения
+</header>
+
+<section>
+    <h1>Романов Кирилл Александрович</h1>
+    <p><b>Южно-Уральский государственный технический колледж</b></p>
+    <p><b>Специальность:</b> Машиностроение</p>
+    <p><b>Направление:</b> Станки с программным управлением</p>
+    <p><b>Место учебы:</b> город Челябинск</p>
+    <p><b>Срок обучения:</b> 2024–2028</p>
+
+    <a class="btn" onclick="showContacts()">Показать мои данные</a>
+
+    <div id="contacts" class="contacts">
+        <p><b>Telegram:</b> <a href="https://t.me/da_killa_one1" target="_blank">https://t.me/da_killa_one1</a></p>
+        <p><b>Почта:</b> <a href="mailto:romanovam196@gmail.com">romanovam196@gmail.com</a></p>
+            <p><b>VK:</b> <a href="https://vk.com/da_killa_one1" target="_blank">https://vk.com/da_killa_one1</a></p>
+    </div>
+</section>
+
+<script>
+function showContacts() {
+    document.getElementById('contacts').style.display = 'block';
+}
+</script>
+
+<footer style="text-align:center;padding:20px;background:#dce3ff;margin-top:40px;font-size:16px;color:#333;">
+    2025 год • Романов Кирилл Александрович • Сайт создан с помощью HTML
+</footer>
+
+</body>
+</html>
